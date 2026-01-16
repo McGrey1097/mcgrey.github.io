@@ -1,0 +1,57 @@
+html {
+  /* px means "pixels". The base font size is now 10 pixels high */
+  font-size: 10px;
+  /* Replace PLACEHOLDER with the font-family property value you got from Google Fonts */
+  font-family: PLACEHOLDER;
+}
+
+h1 {
+  font-size: 60px;
+  text-align: center;
+}
+
+p,
+li {
+  font-size: 16px;
+  line-height: 2;
+  letter-spacing: 1px;
+}
+
+body {
+  width: 1500px;
+  margin: 0 auto;
+  background-color: #ff9500;
+  padding: 0 20px 20px 20px;
+  border: 5px solid black;
+}
+
+img {
+  display: block;
+  margin: 0 auto 20px auto;
+  max-width: 100%;
+  height: auto;
+  border: 3px solid black;
+}
+h2 {
+  font-size: 30px;
+  margin-top: 40px;
+  text-align: center;
+}
+a {
+  color: #0000ff;
+}
+a:hover {
+  color: #ff0000;
+}
+ul {
+  margin-left: 20px;
+}
+li {
+  margin-bottom: 10px;
+}
+strong {
+  font-weight: 700;
+}
+em {
+  font-style: italic;
+}
